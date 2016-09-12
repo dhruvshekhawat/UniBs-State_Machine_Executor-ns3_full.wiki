@@ -69,3 +69,4 @@ software-defined state machines. The immense flexibility gained from being able 
 between protocols on-the-fly can lead to this mechanism being endorsed in the real
 commercial world.
 
+For a detailed explanation of the project refer to - [State_Machine_Executor Report](https://drive.google.com/open?id=0B-jpEEacF1bna2xZbUctS2ZJRzQ)
